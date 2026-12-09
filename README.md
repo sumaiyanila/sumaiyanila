@@ -75,6 +75,12 @@ Based in Manchester, UK, and open to graduate tech roles in Manchester or remote
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
 
+## 🔥 Featured Projects
+
+| Project | What it does | Tech |
+| --- | --- | --- |
+| [Interview Practice Coach](https://github.com/sumaiyanila/interview-practice-coach) | Voice AI interviewer that asks questions out loud and gives feedback on every answer | Next.js, TypeScript, WebRTC, OpenAI Realtime API |
+| [Watclog](https://github.com/sumaiyanila/watclog) | Tracking app for movies and series | *HTML,CSS,JavaScript* | 
 
 ## 📊 GitHub Stats
 
