@@ -81,7 +81,7 @@ Based in Manchester, UK, and open to graduate tech roles in Manchester or remote
 | --- | --- | --- |
 | [Interview Practice Coach](https://github.com/sumaiyanila/interview-practice-coach) | Voice AI interviewer that asks questions out loud and gives feedback on every answer | Next.js, TypeScript, WebRTC, OpenAI Realtime API |
 | [Watchlog](https://github.com/sumaiyanila/watchlog) | Tracking app for movies and series | *HTML,CSS,JavaScript* | 
-| [Security Log monitoring] (https://github.com/sumaiyanila/security-log-monitoring) | Detecting and investigating SSH authentication attacks with Splunk | Splunk (SPL, Simple XML dashboards, props.conf field extractions), Python, Docker |
+| [Security Log monitoring](https://github.com/sumaiyanila/security-log-monitoring) | Detecting and investigating SSH authentication attacks with Splunk | Splunk (SPL, Simple XML dashboards, props.conf field extractions), Python, Docker |
 
 ## 📊 GitHub Stats
 
