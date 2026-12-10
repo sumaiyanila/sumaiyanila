@@ -80,7 +80,7 @@ Based in Manchester, UK, and open to graduate tech roles in Manchester or remote
 | Project | What it does | Tech |
 | --- | --- | --- |
 | [Interview Practice Coach](https://github.com/sumaiyanila/interview-practice-coach) | Voice AI interviewer that asks questions out loud and gives feedback on every answer | Next.js, TypeScript, WebRTC, OpenAI Realtime API |
-| [Watclog](https://github.com/sumaiyanila/watclog) | Tracking app for movies and series | *HTML,CSS,JavaScript* | 
+| [Watchlog](https://github.com/sumaiyanila/watchlog) | Tracking app for movies and series | *HTML,CSS,JavaScript* | 
 
 ## 📊 GitHub Stats
 
