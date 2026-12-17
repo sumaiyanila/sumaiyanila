@@ -80,13 +80,14 @@ Based in Manchester, UK, and open to graduate tech roles in Manchester or remote
 | Project | What it does | Tech |
 | --- | --- | --- |
 | [Interview Practice Coach](https://github.com/sumaiyanila/interview-practice-coach) | Voice AI interviewer that asks questions out loud and gives feedback on every answer | Next.js, TypeScript, WebRTC, OpenAI Realtime API |
-| [Watchlog](https://github.com/sumaiyanila/watchlog) | Tracking app for movies and series |  ![HTML](https://img.shields.io/badge/HTML5-F4698F?style=flat-square) ![CSS](https://img.shields.io/badge/CSS3-FC8EAC?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4A1D33?style=flat-square)
- | 
+| [Watchlog](https://github.com/sumaiyanila/watchlog) | Tracking app for movies and series |  ![HTML](https://img.shields.io/badge/HTML5-F4698F?style=flat-square) ![CSS](https://img.shields.io/badge/CSS3-FC8EAC?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4A1D33?style=flat-square) | 
+
 | [Security Log monitoring](https://github.com/sumaiyanila/security-log-monitoring) | Detecting and investigating SSH authentication attacks with Splunk | Splunk (SPL, Simple XML dashboards, props.conf field extractions), Python, Docker |
+
 | [My Shelf](https://github.com/sumaiyanila/My-Shelf)) | Tracking app for Book and qoute | ![HTML5](https://img.shields.io/badge/HTML5-F4698F?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-FC8EAC?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4A1D33?style=flat-square)
 
 
-| 
+
 
 ## 📊 GitHub Stats
 
